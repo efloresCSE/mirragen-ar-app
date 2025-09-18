@@ -1,44 +1,61 @@
-# Unity generated files
+# ========== Unity ==========
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unity Generated
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
-[Uu]ser[Ss]ettings/
+UserSettings/
+MemoryCaptures/
 
-# Visual Studio cache files
-*.tmp
+# Asset Store tools
+Assets/AssetStoreTools*
+
+# Cache
+[Ll]ibrary/PackageCache/
+[Ll]ibrary/ScriptAssemblies/
+[Ll]ibrary/Artifacts/
+[Ll]ibrary/PlayerDataCache/
+
+# Auto-generated VS/JetBrains files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
 *.user
-*.userprefs
-*.pidb
-*.booproj
-*.svd
-*.pdb
-*.mdb
-*.opendb
-*.VC.db
+*.unityproj
 
-# Unity3D generated meta files
-*.pidb.meta
-*.pdb.meta
-*.mdb.meta
-
-# Unity3D generated file on crash reports
-sysinfo.txt
-
-# Builds
+# Build outputs
 *.apk
 *.aab
-*.unitypackage
+*.ipa
 *.app
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
 
-# Crashlytics generated file
-crashlytics-build.properties
+# Crash dumps
+*.stackdump
+*.crash
 
-# Packed Addressables
-/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+# ========== Optional ==========
+# If you keep large test builds, ignore them too
+TestBuilds/
 
-# Temporary auto-generated Android Assets
-/[Aa]ssets/[Ss]treamingAssets/aa.meta
-/[Aa]ssets/[Ss]treamingAssets/aa/*s
+# Ignore local build products
+Builds/
+
+# If using mediapipe plugin, ignore its precompiled libs (commit source code only)
+Packages/com.github.homuler.mediapipe/Runtime/Plugins/**/*.so
+Packages/com.github.homuler.mediapipe/Runtime/Plugins/**/*.dylib
+Packages/com.github.homuler.mediapipe/Runtime/Plugins/**/*.aar
